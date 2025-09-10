@@ -1,3 +1,31 @@
-.body {
+body {
     display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    background-color: #1f2937;
+}
+.hero {
+    display: flex;
+    background-color: #1f2937;
+}
+.info {
+    display: flex;
+    justify-content: center;
+}
+.box {
+    height: 100px;
+    width: 100px;
+    border: 10px solid blue;
+}
+.quote {
+    background-color: grey;
+}
+.cta {
+    background-color: lightblue;
+}
+.footer {
+    background-color: #1f2937;
 }
