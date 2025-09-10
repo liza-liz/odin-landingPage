@@ -121,7 +121,27 @@ button {
     font-weight: 900;
 }
 .cta {
-    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    padding: 16px 15%;
+}
+.cta .box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+    flex: 1 1 auto;
+    background-color: #3882f6;
+    padding: 16px 10%;
+}
+.cta .text {
+    color: #f9faf8;
+}
+.cta button {
+    margin-left: auto;
+    border: 2px solid #f9faf8;
 }
 .footer {
     background-color: #1f2937;
