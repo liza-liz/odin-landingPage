@@ -1,11 +1,34 @@
 body {
+    font-family: Geneva, Verdana, sans-serif;
+    margin: 0;
     display: flex;
     flex-direction: column;
 }
 
 .header {
     display: flex;
+    justify-content: space-between;
+    align-items: center;
     background-color: #1f2937;
+    color: white;
+    padding: 16px 10%;
+}
+.header .logo {
+    font-size: 20px;
+    font-weight: 900;
+}
+.header a, a:visited {
+    text-decoration: none;
+    font-size: 14px;
+    color: rgb(229, 229, 229);
+}
+.header ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: baseline;
+    gap: 16px;
 }
 .hero {
     display: flex;
