@@ -57,6 +57,8 @@ body {
     justify-content: center;
     align-items: center;
     background-color: gray;
+    box-sizing: border-box;
+    padding: 16px;
 }
 button {
     background-color: #3882f6;
