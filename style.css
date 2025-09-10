@@ -1,5 +1,5 @@
 body {
-    font-family: Geneva, Verdana, sans-serif;
+    font-family: Roboto, Geneva, Verdana, sans-serif;
     margin: 0;
     display: flex;
     flex-direction: column;
@@ -125,7 +125,7 @@ button {
     display: flex;
     justify-content: center;
     align-items: center;
-    min-height: 50vh;
+    min-height: 35vh;
     padding: 16px 15%;
 }
 .cta .box {
@@ -135,10 +135,14 @@ button {
     gap: 32px;
     flex: 1 1 auto;
     background-color: #3882f6;
-    padding: 16px 10%;
+    padding: 32px 10%;
 }
-.cta .text {
+.cta .text h2, .cta .text p{
+    margin: 0;
     color: #f9faf8;
+}
+.text h2 {
+    font-weight: 900;
 }
 .cta button {
     margin-left: auto;
