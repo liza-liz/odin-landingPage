@@ -85,7 +85,7 @@ button {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 16px;
+    gap: 24px;
 }
 .info .card {
     display: flex;
